@@ -1,0 +1,342 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_PublishTargetUrl>D:\AD_Port_Main\Recent_Token_Publish</_PublishTargetUrl>
+    <History>True|2024-06-19T12:34:01.0729670Z;True|2024-06-19T17:25:49.8135193+05:30;True|2024-06-14T16:48:55.3870894+05:30;True|2024-06-14T14:11:14.5542110+05:30;True|2024-06-13T14:48:58.7761422+05:30;False|2024-06-08T14:08:11.1178145+05:30;True|2024-06-08T12:10:20.9504529+05:30;True|2024-06-05T10:43:13.8829722+05:30;True|2024-06-05T10:28:39.7031005+05:30;True|2024-06-04T11:11:41.6891334+05:30;True|2024-05-31T11:33:00.3746851+05:30;True|2024-05-28T14:40:35.8517120+05:30;True|2024-05-27T14:20:38.1973160+05:30;True|2024-05-27T14:18:29.8032651+05:30;True|2024-05-20T10:15:07.6021638+05:30;True|2024-05-17T15:45:58.2771410+05:30;False|2024-05-17T15:45:21.5648500+05:30;True|2024-05-17T15:30:21.2985149+05:30;True|2024-05-15T15:33:22.4378254+05:30;True|2024-05-15T11:49:48.7604789+05:30;True|2024-04-26T16:59:15.4053891+05:30;True|2024-04-26T16:59:02.6634044+05:30;True|2024-04-16T18:05:44.8915126+05:30;True|2024-04-10T17:49:52.3096303+05:30;True|2024-04-08T11:21:53.9252672+05:30;True|2024-04-04T15:54:27.1710568+05:30;True|2024-03-14T11:08:30.1162581+05:30;True|2024-03-14T11:07:26.7836576+05:30;True|2024-03-12T15:35:19.6481234+05:30;True|2024-03-12T15:29:25.6100853+05:30;True|2024-02-07T10:24:49.6675511+05:30;True|2024-01-29T10:00:03.0875483+05:30;True|2024-01-27T13:18:35.0110483+05:30;True|2024-01-26T13:11:28.1110981+05:30;True|2024-01-24T10:21:31.8781393+05:30;</History>
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="ApplicationInsights.config">
+      <publishTime>01/23/2024 10:46:08</publishTime>
+    </File>
+    <File Include="bin/Antlr3.Runtime.dll">
+      <publishTime>01/23/2024 10:43:54</publishTime>
+    </File>
+    <File Include="bin/Antlr3.Runtime.pdb">
+      <publishTime>01/23/2024 10:43:54</publishTime>
+    </File>
+    <File Include="bin/ApplicationInsights.config">
+      <publishTime>01/23/2024 10:46:08</publishTime>
+    </File>
+    <File Include="bin/DnsClient.dll">
+      <publishTime>01/23/2024 10:43:55</publishTime>
+    </File>
+    <File Include="bin/libzstd.dll">
+      <publishTime>01/23/2024 10:44:34</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.Agent.Intercept.dll">
+      <publishTime>01/23/2024 10:43:58</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.DependencyCollector.dll">
+      <publishTime>01/23/2024 10:43:58</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.PerfCounterCollector.dll">
+      <publishTime>01/23/2024 10:43:59</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.ServerTelemetryChannel.dll">
+      <publishTime>01/23/2024 10:44:01</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.Web.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AI.WindowsServer.dll">
+      <publishTime>01/23/2024 10:44:01</publishTime>
+    </File>
+    <File Include="bin/Microsoft.ApplicationInsights.dll">
+      <publishTime>01/23/2024 10:43:57</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNetCore.Authorization.dll">
+      <publishTime>01/23/2024 10:44:07</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNetCore.Hosting.Abstractions.dll">
+      <publishTime>01/23/2024 10:44:08</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNetCore.Hosting.Server.Abstractions.dll">
+      <publishTime>01/23/2024 10:44:09</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNetCore.Http.Abstractions.dll">
+      <publishTime>01/23/2024 10:44:10</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNetCore.Http.dll">
+      <publishTime>01/23/2024 10:44:09</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNetCore.Http.Extensions.dll">
+      <publishTime>01/23/2024 10:44:10</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNetCore.Http.Features.dll">
+      <publishTime>01/23/2024 10:44:11</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNetCore.JsonPatch.dll">
+      <publishTime>01/23/2024 10:44:11</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNetCore.Mvc.Abstractions.dll">
+      <publishTime>01/23/2024 10:44:11</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNetCore.Mvc.Core.dll">
+      <publishTime>01/23/2024 10:44:12</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNetCore.Mvc.Formatters.Json.dll">
+      <publishTime>01/23/2024 10:44:13</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNetCore.Routing.Abstractions.dll">
+      <publishTime>01/23/2024 10:44:14</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNetCore.Routing.dll">
+      <publishTime>01/23/2024 10:44:14</publishTime>
+    </File>
+    <File Include="bin/Microsoft.AspNetCore.WebUtilities.dll">
+      <publishTime>01/23/2024 10:44:15</publishTime>
+    </File>
+    <File Include="bin/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll">
+      <publishTime>01/23/2024 10:44:15</publishTime>
+    </File>
+    <File Include="bin/Microsoft.DotNet.InternalAbstractions.dll">
+      <publishTime>01/23/2024 10:44:18</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Extensions.Configuration.Abstractions.dll">
+      <publishTime>01/23/2024 10:44:18</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Extensions.DependencyInjection.Abstractions.dll">
+      <publishTime>01/23/2024 10:44:19</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Extensions.DependencyModel.dll">
+      <publishTime>01/23/2024 10:44:19</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Extensions.FileProviders.Abstractions.dll">
+      <publishTime>01/23/2024 10:44:20</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Extensions.Logging.Abstractions.dll">
+      <publishTime>01/23/2024 10:44:20</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Extensions.ObjectPool.dll">
+      <publishTime>01/23/2024 10:44:20</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Extensions.Options.dll">
+      <publishTime>01/23/2024 10:44:20</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Extensions.PlatformAbstractions.dll">
+      <publishTime>01/23/2024 10:44:21</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Extensions.Primitives.dll">
+      <publishTime>01/23/2024 10:44:21</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Net.Http.Headers.dll">
+      <publishTime>01/23/2024 10:44:24</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Owin.Cors.dll">
+      <publishTime>01/23/2024 10:44:25</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Owin.dll">
+      <publishTime>01/23/2024 10:44:25</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Owin.Host.SystemWeb.dll">
+      <publishTime>01/23/2024 10:44:25</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Owin.Security.dll">
+      <publishTime>01/23/2024 10:44:26</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Owin.Security.OAuth.dll">
+      <publishTime>01/23/2024 10:44:26</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Web.Infrastructure.dll">
+      <publishTime>01/23/2024 10:44:26</publishTime>
+    </File>
+    <File Include="bin/mongocrypt.dll">
+      <publishTime>01/23/2024 10:44:36</publishTime>
+    </File>
+    <File Include="bin/MongoDB.Bson.dll">
+      <publishTime>01/23/2024 10:44:28</publishTime>
+    </File>
+    <File Include="bin/MongoDB.Driver.Core.dll">
+      <publishTime>01/23/2024 10:44:33</publishTime>
+    </File>
+    <File Include="bin/MongoDB.Driver.dll">
+      <publishTime>01/23/2024 10:44:29</publishTime>
+    </File>
+    <File Include="bin/MongoDB.Driver.Legacy.dll">
+      <publishTime>01/23/2024 10:44:27</publishTime>
+    </File>
+    <File Include="bin/MongoDB.LibMongocrypt.dll">
+      <publishTime>01/23/2024 10:44:36</publishTime>
+    </File>
+    <File Include="bin/Newtonsoft.Json.dll">
+      <publishTime>01/23/2024 10:44:38</publishTime>
+    </File>
+    <File Include="bin/Owin.dll">
+      <publishTime>01/23/2024 10:44:39</publishTime>
+    </File>
+    <File Include="bin/roslyn/csc.exe">
+      <publishTime>01/23/2024 10:44:21</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.Build.Tasks.CodeAnalysis.dll">
+      <publishTime>01/23/2024 10:44:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.CSharp.dll">
+      <publishTime>01/23/2024 10:44:22</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.dll">
+      <publishTime>01/23/2024 10:44:23</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CodeAnalysis.VisualBasic.dll">
+      <publishTime>01/23/2024 10:44:23</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.CSharp.Core.targets">
+      <publishTime>01/23/2024 10:44:23</publishTime>
+    </File>
+    <File Include="bin/roslyn/Microsoft.VisualBasic.Core.targets">
+      <publishTime>01/23/2024 10:44:23</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Collections.Immutable.dll">
+      <publishTime>01/23/2024 10:44:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/System.Reflection.Metadata.dll">
+      <publishTime>01/23/2024 10:44:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/vbc.exe">
+      <publishTime>01/23/2024 10:44:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe">
+      <publishTime>01/23/2024 10:44:24</publishTime>
+    </File>
+    <File Include="bin/roslyn/VBCSCompiler.exe.config">
+      <publishTime>01/23/2024 10:44:24</publishTime>
+    </File>
+    <File Include="bin/SharpCompress.dll">
+      <publishTime>01/23/2024 10:44:40</publishTime>
+    </File>
+    <File Include="bin/snappy32.dll">
+      <publishTime>01/23/2024 10:44:34</publishTime>
+    </File>
+    <File Include="bin/snappy64.dll">
+      <publishTime>01/23/2024 10:44:34</publishTime>
+    </File>
+    <File Include="bin/Swashbuckle.Core.dll">
+      <publishTime>01/23/2024 10:44:41</publishTime>
+    </File>
+    <File Include="bin/System.Buffers.dll">
+      <publishTime>01/23/2024 10:44:42</publishTime>
+    </File>
+    <File Include="bin/System.ComponentModel.Primitives.dll">
+      <publishTime>01/23/2024 10:44:50</publishTime>
+    </File>
+    <File Include="bin/System.ComponentModel.TypeConverter.dll">
+      <publishTime>01/23/2024 10:44:51</publishTime>
+    </File>
+    <File Include="bin/System.Diagnostics.DiagnosticSource.dll">
+      <publishTime>01/23/2024 10:44:59</publishTime>
+    </File>
+    <File Include="bin/System.Net.Http.Formatting.dll">
+      <publishTime>01/23/2024 10:44:03</publishTime>
+    </File>
+    <File Include="bin/System.Runtime.CompilerServices.Unsafe.dll">
+      <publishTime>01/23/2024 10:45:33</publishTime>
+    </File>
+    <File Include="bin/System.Runtime.InteropServices.RuntimeInformation.dll">
+      <publishTime>01/23/2024 10:45:49</publishTime>
+    </File>
+    <File Include="bin/System.Text.Encodings.Web.dll">
+      <publishTime>01/23/2024 10:46:04</publishTime>
+    </File>
+    <File Include="bin/System.Web.Cors.dll">
+      <publishTime>01/23/2024 10:44:02</publishTime>
+    </File>
+    <File Include="bin/System.Web.Helpers.dll">
+      <publishTime>01/23/2024 10:44:05</publishTime>
+    </File>
+    <File Include="bin/System.Web.Http.dll">
+      <publishTime>01/23/2024 10:44:04</publishTime>
+    </File>
+    <File Include="bin/System.Web.Http.WebHost.dll">
+      <publishTime>01/23/2024 10:44:05</publishTime>
+    </File>
+    <File Include="bin/System.Web.Mvc.dll">
+      <publishTime>01/23/2024 10:44:02</publishTime>
+    </File>
+    <File Include="bin/System.Web.Optimization.dll">
+      <publishTime>01/23/2024 10:44:03</publishTime>
+    </File>
+    <File Include="bin/System.Web.Razor.dll">
+      <publishTime>01/23/2024 10:44:03</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Deployment.dll">
+      <publishTime>01/23/2024 10:44:05</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.dll">
+      <publishTime>01/23/2024 10:44:06</publishTime>
+    </File>
+    <File Include="bin/System.Web.WebPages.Razor.dll">
+      <publishTime>01/23/2024 10:44:07</publishTime>
+    </File>
+    <File Include="bin/TokenBasedAPI.dll">
+      <publishTime>06/19/2024 18:03:49</publishTime>
+    </File>
+    <File Include="bin/TokenBasedAPI.pdb">
+      <publishTime>06/19/2024 18:03:49</publishTime>
+    </File>
+    <File Include="bin/WebActivatorEx.dll">
+      <publishTime>01/23/2024 10:46:07</publishTime>
+    </File>
+    <File Include="bin/WebGrease.dll">
+      <publishTime>01/23/2024 10:46:08</publishTime>
+    </File>
+    <File Include="Content/Site.css">
+      <publishTime>01/23/2024 10:46:28</publishTime>
+    </File>
+    <File Include="Core/Compression/Snappy/lib/win/snappy32.dll">
+      <publishTime>01/23/2024 10:46:28</publishTime>
+    </File>
+    <File Include="Core/Compression/Snappy/lib/win/snappy64.dll">
+      <publishTime>01/23/2024 10:46:28</publishTime>
+    </File>
+    <File Include="Core/Compression/Zstandard/lib/win/libzstd.dll">
+      <publishTime>01/23/2024 10:46:28</publishTime>
+    </File>
+    <File Include="Global.asax">
+      <publishTime>01/23/2024 10:46:08</publishTime>
+    </File>
+    <File Include="libmongocrypt.dylib">
+      <publishTime>01/23/2024 10:46:08</publishTime>
+    </File>
+    <File Include="libmongocrypt.so">
+      <publishTime>01/23/2024 10:46:08</publishTime>
+    </File>
+    <File Include="libzstd.dll">
+      <publishTime>01/23/2024 10:44:34</publishTime>
+    </File>
+    <File Include="mongocrypt.dll">
+      <publishTime>01/23/2024 10:46:08</publishTime>
+    </File>
+    <File Include="packages.config">
+      <publishTime>01/23/2024 10:46:08</publishTime>
+    </File>
+    <File Include="scripts/ai.0.22.9-build00167.js">
+      <publishTime>01/23/2024 10:46:48</publishTime>
+    </File>
+    <File Include="scripts/ai.0.22.9-build00167.min.js">
+      <publishTime>01/23/2024 10:46:48</publishTime>
+    </File>
+    <File Include="snappy32.dll">
+      <publishTime>01/23/2024 10:44:34</publishTime>
+    </File>
+    <File Include="snappy64.dll">
+      <publishTime>01/23/2024 10:44:34</publishTime>
+    </File>
+    <File Include="Views/Shared/Error.cshtml">
+      <publishTime>01/23/2024 10:46:48</publishTime>
+    </File>
+    <File Include="Views/Shared/_Layout.cshtml">
+      <publishTime>01/23/2024 10:46:48</publishTime>
+    </File>
+    <File Include="Views/web.config">
+      <publishTime>01/23/2024 10:46:48</publishTime>
+    </File>
+    <File Include="Views/_ViewStart.cshtml">
+      <publishTime>01/23/2024 10:46:48</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>01/23/2024 17:47:35</publishTime>
+    </File>
+  </ItemGroup>
+</Project>

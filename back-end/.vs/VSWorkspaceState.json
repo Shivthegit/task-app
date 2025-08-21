@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\TokenBasedAPI",
+    "\\TokenBasedAPI\\Controllers",
+    "\\TokenBasedAPI\\Models",
+    "\\TokenBasedAPI\\WebApi"
+  ],
+  "SelectedNode": "\\TokenBasedAPI\\WebApi\\ITicketRepository.cs",
+  "PreviewInSolutionExplorer": false
+}
